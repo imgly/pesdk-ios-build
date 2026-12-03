@@ -1,6 +1,13 @@
 ## [Unreleased]
 
 
+## [11.10.7]
+
+### Fixed
+
+- [PhotoEditorSDK] Fixed a crash when a photo preview could not be loaded and the editor was configured to require a crop aspect ratio.
+
+
 ## [11.10.6]
 
 ### Fixed
