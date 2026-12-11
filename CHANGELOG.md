@@ -1,6 +1,14 @@
 ## [Unreleased]
 
 
+## [11.10.8]
+
+### Fixed
+
+- [PhotoEditorSDK] Reduced virtual address-space growth on iOS 27 when exporting consecutive 8-bit RGB photos supplied as UIImage.
+- [PhotoEditorSDK] Photo export now reports an error when the on-device Core Image encoder fails or produces no data.
+
+
 ## [11.10.7]
 
 ### Fixed
